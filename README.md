@@ -1,4 +1,8 @@
 # C-project-
+What This Project Does
+This project is a simple C language program that takes a set of integer numbers from the user and performs different operations on them.
+The program stores all the entered numbers in an original array and separates them into two different arrays: one for even numbers and another for odd numbers. It also counts how many numbers are positive, negative and zero.
+After processing all the numbers, the program displays the original array, separated even and odd numbers, and their respective counts.
 1. Header File: #include <stdio.h> allows us to use printf() and scanf().
 2. Main Function: int main() is the starting point of the program.
 3. Variables and Arrays: Three arrays are created. The original array stores all numbers, the even array stores even numbers, and the odd array stores odd numbers.
